@@ -1,0 +1,3067 @@
+<html xmlns:v="urn:schemas-microsoft-com:vml" xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:x="urn:schemas-microsoft-com:office:excel" xmlns="http://www.w3.org/TR/REC-html40">
+ <head>
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+  <meta name="ProgId" content="Excel.Sheet">
+  <meta name="Generator" content="WPS Office ET">
+  <!--[if gte mso 9]>
+   <xml>
+    <o:DocumentProperties>
+     <o:Created>2022-12-01T20:16:18</o:Created>
+     <o:LastAuthor>鱼头哥</o:LastAuthor>
+     <o:LastSaved>2022-12-01T20:16:37</o:LastSaved>
+    </o:DocumentProperties>
+    <o:CustomDocumentProperties>
+     <o:ICV dt:dt="string">2B80EC85746E45F0B585FFDE6D9B0481</o:ICV>
+     <o:KSOProductBuildVer dt:dt="string">2052-11.1.0.12763</o:KSOProductBuildVer>
+    </o:CustomDocumentProperties>
+   </xml>
+  <![endif]-->
+  <style>
+<!-- @page
+	{margin:1.00in 0.75in 1.00in 0.75in;
+	mso-header-margin:0.50in;
+	mso-footer-margin:0.50in;}
+tr
+	{mso-height-source:auto;
+	mso-ruby-visibility:none;}
+col
+	{mso-width-source:auto;
+	mso-ruby-visibility:none;}
+br
+	{mso-data-placement:same-cell;}
+.font0
+	{color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font1
+	{color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font2
+	{color:#000000;
+	font-size:10.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"Arial Unicode MS";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font3
+	{color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.font4
+	{color:#3F3F76;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.font5
+	{color:#9C0006;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.font6
+	{color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.font7
+	{color:#0000FF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:underline;
+	text-underline-style:single;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font8
+	{color:#800080;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:underline;
+	text-underline-style:single;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font9
+	{color:#44546A;
+	font-size:11.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font10
+	{color:#FF0000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.font11
+	{color:#44546A;
+	font-size:18.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font12
+	{color:#7F7F7F;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:italic;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.font13
+	{color:#44546A;
+	font-size:15.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font14
+	{color:#44546A;
+	font-size:13.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:134;}
+.font15
+	{color:#3F3F3F;
+	font-size:11.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.font16
+	{color:#FA7D00;
+	font-size:11.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.font17
+	{color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.font18
+	{color:#FA7D00;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.font19
+	{color:#000000;
+	font-size:11.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.font20
+	{color:#006100;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.font21
+	{color:#9C6500;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:"宋体";
+	mso-generic-font-family:auto;
+	mso-font-charset:0;}
+.style0
+	{mso-number-format:"General";
+	text-align:general;
+	vertical-align:middle;
+	white-space:nowrap;
+	mso-rotate:0;
+	mso-pattern:auto;
+	mso-background-source:auto;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	border:none;
+	mso-protection:locked visible;
+	mso-style-name:"常规";
+	mso-style-id:0;}
+.style16
+	{mso-number-format:"_ \0022\00A5\0022* \#\,\#\#0_ \;_ \0022\00A5\0022* \\-\#\,\#\#0_ \;_ \0022\00A5\0022* \0022-\0022_ \;_ \@_ ";
+	mso-style-name:"货币[0]";
+	mso-style-id:7;}
+.style17
+	{mso-pattern:auto none;
+	background:#EDEDED;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"20% - 强调文字颜色 3";}
+.style18
+	{mso-pattern:auto none;
+	background:#FFCC99;
+	color:#3F3F76;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	border:.5pt solid #7F7F7F;
+	mso-style-name:"输入";}
+.style19
+	{mso-number-format:"_ \0022\00A5\0022* \#\,\#\#0\.00_ \;_ \0022\00A5\0022* \\-\#\,\#\#0\.00_ \;_ \0022\00A5\0022* \0022-\0022??_ \;_ \@_ ";
+	mso-style-name:"货币";
+	mso-style-id:4;}
+.style20
+	{mso-number-format:"_ * \#\,\#\#0_ \;_ * \\-\#\,\#\#0_ \;_ * \0022-\0022_ \;_ \@_ ";
+	mso-style-name:"千位分隔[0]";
+	mso-style-id:6;}
+.style21
+	{mso-pattern:auto none;
+	background:#DBDBDB;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"40% - 强调文字颜色 3";}
+.style22
+	{mso-pattern:auto none;
+	background:#FFC7CE;
+	color:#9C0006;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"差";}
+.style23
+	{mso-number-format:"_ * \#\,\#\#0\.00_ \;_ * \\-\#\,\#\#0\.00_ \;_ * \0022-\0022??_ \;_ \@_ ";
+	mso-style-name:"千位分隔";
+	mso-style-id:3;}
+.style24
+	{mso-pattern:auto none;
+	background:#C9C9C9;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"60% - 强调文字颜色 3";}
+.style25
+	{color:#0000FF;
+	font-size:11.0pt;
+	text-decoration:underline;
+	text-underline-style:single;
+	font-family:宋体;
+	mso-style-name:"超链接";
+	mso-style-id:8;}
+.style26
+	{mso-number-format:"0%";
+	mso-style-name:"百分比";
+	mso-style-id:5;}
+.style27
+	{color:#800080;
+	font-size:11.0pt;
+	text-decoration:underline;
+	text-underline-style:single;
+	font-family:宋体;
+	mso-style-name:"已访问的超链接";
+	mso-style-id:9;}
+.style28
+	{mso-pattern:auto none;
+	background:#FFFFCC;
+	border:.5pt solid #B2B2B2;
+	mso-style-name:"注释";}
+.style29
+	{mso-pattern:auto none;
+	background:#F4B084;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"60% - 强调文字颜色 2";}
+.style30
+	{color:#44546A;
+	font-size:11.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	mso-style-name:"标题 4";}
+.style31
+	{color:#FF0000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"警告文本";}
+.style32
+	{color:#44546A;
+	font-size:18.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	mso-style-name:"标题";}
+.style33
+	{color:#7F7F7F;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:italic;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"解释性文本";}
+.style34
+	{color:#44546A;
+	font-size:15.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	border-bottom:1.0pt solid #5B9BD5;
+	mso-style-name:"标题 1";}
+.style35
+	{color:#44546A;
+	font-size:13.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	border-bottom:1.0pt solid #5B9BD5;
+	mso-style-name:"标题 2";}
+.style36
+	{mso-pattern:auto none;
+	background:#9BC2E6;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"60% - 强调文字颜色 1";}
+.style37
+	{color:#44546A;
+	font-size:11.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	border-bottom:1.0pt solid #ACCCEA;
+	mso-style-name:"标题 3";}
+.style38
+	{mso-pattern:auto none;
+	background:#FFD966;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"60% - 强调文字颜色 4";}
+.style39
+	{mso-pattern:auto none;
+	background:#F2F2F2;
+	color:#3F3F3F;
+	font-size:11.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	border:.5pt solid #3F3F3F;
+	mso-style-name:"输出";}
+.style40
+	{mso-pattern:auto none;
+	background:#F2F2F2;
+	color:#FA7D00;
+	font-size:11.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	border:.5pt solid #7F7F7F;
+	mso-style-name:"计算";}
+.style41
+	{mso-pattern:auto none;
+	background:#A5A5A5;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	border:2.0pt double #3F3F3F;
+	mso-style-name:"检查单元格";}
+.style42
+	{mso-pattern:auto none;
+	background:#E2EFDA;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"20% - 强调文字颜色 6";}
+.style43
+	{mso-pattern:auto none;
+	background:#ED7D31;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"强调文字颜色 2";}
+.style44
+	{color:#FA7D00;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	border-bottom:2.0pt double #FF8001;
+	mso-style-name:"链接单元格";}
+.style45
+	{color:#000000;
+	font-size:11.0pt;
+	font-weight:700;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	border-top:.5pt solid #5B9BD5;
+	border-bottom:2.0pt double #5B9BD5;
+	mso-style-name:"汇总";}
+.style46
+	{mso-pattern:auto none;
+	background:#C6EFCE;
+	color:#006100;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"好";}
+.style47
+	{mso-pattern:auto none;
+	background:#FFEB9C;
+	color:#9C6500;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"适中";}
+.style48
+	{mso-pattern:auto none;
+	background:#D9E1F2;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"20% - 强调文字颜色 5";}
+.style49
+	{mso-pattern:auto none;
+	background:#5B9BD5;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"强调文字颜色 1";}
+.style50
+	{mso-pattern:auto none;
+	background:#DDEBF7;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"20% - 强调文字颜色 1";}
+.style51
+	{mso-pattern:auto none;
+	background:#BDD7EE;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"40% - 强调文字颜色 1";}
+.style52
+	{mso-pattern:auto none;
+	background:#FCE4D6;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"20% - 强调文字颜色 2";}
+.style53
+	{mso-pattern:auto none;
+	background:#F8CBAD;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"40% - 强调文字颜色 2";}
+.style54
+	{mso-pattern:auto none;
+	background:#A5A5A5;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"强调文字颜色 3";}
+.style55
+	{mso-pattern:auto none;
+	background:#FFC000;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"强调文字颜色 4";}
+.style56
+	{mso-pattern:auto none;
+	background:#FFF2CC;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"20% - 强调文字颜色 4";}
+.style57
+	{mso-pattern:auto none;
+	background:#FFE699;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"40% - 强调文字颜色 4";}
+.style58
+	{mso-pattern:auto none;
+	background:#4472C4;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"强调文字颜色 5";}
+.style59
+	{mso-pattern:auto none;
+	background:#B4C6E7;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"40% - 强调文字颜色 5";}
+.style60
+	{mso-pattern:auto none;
+	background:#8EA9DB;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"60% - 强调文字颜色 5";}
+.style61
+	{mso-pattern:auto none;
+	background:#70AD47;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"强调文字颜色 6";}
+.style62
+	{mso-pattern:auto none;
+	background:#C6E0B4;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"40% - 强调文字颜色 6";}
+.style63
+	{mso-pattern:auto none;
+	background:#A9D08E;
+	color:#FFFFFF;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:0;
+	mso-style-name:"60% - 强调文字颜色 6";}
+td
+	{mso-style-parent:style0;
+	padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	mso-number-format:"General";
+	text-align:general;
+	vertical-align:middle;
+	white-space:nowrap;
+	mso-rotate:0;
+	mso-pattern:auto;
+	mso-background-source:auto;
+	color:#000000;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:宋体;
+	mso-generic-font-family:auto;
+	mso-font-charset:134;
+	border:none;
+	mso-protection:locked visible;}
+.xl65
+	{mso-style-parent:style0;
+	mso-number-format:"\@";
+	mso-font-charset:134;
+	border:.5pt solid windowtext;}
+.xl66
+	{mso-style-parent:style0;
+	mso-font-charset:134;
+	border-left:.5pt solid windowtext;}
+.xl67
+	{mso-style-parent:style0;
+	text-align:center;
+	font-size:10.0pt;
+	font-family:Arial Unicode MS;
+	mso-font-charset:134;
+	border:.5pt solid windowtext;}
+.xl68
+	{mso-style-parent:style0;
+	mso-font-charset:134;
+	border-right:.5pt solid windowtext;}
+.xl69
+	{mso-style-parent:style0;
+	text-align:center;
+	mso-font-charset:134;
+	border:.5pt solid windowtext;}
+.xl70
+	{mso-style-parent:style0;
+	text-align:center;
+	white-space:normal;
+	font-size:10.0pt;
+	font-family:Arial Unicode MS;
+	mso-font-charset:134;
+	border:.5pt solid windowtext;}
+ -->  </style>
+  <!--[if gte mso 9]>
+   <xml>
+    <x:ExcelWorkbook>
+     <x:ExcelWorksheets>
+      <x:ExcelWorksheet>
+       <x:Name>export (67)</x:Name>
+       <x:WorksheetOptions>
+        <x:DefaultRowHeight>270</x:DefaultRowHeight>
+        <x:Selected/>
+        <x:Panes>
+         <x:Pane>
+          <x:Number>3</x:Number>
+          <x:ActiveCol>3</x:ActiveCol>
+          <x:ActiveRow>3</x:ActiveRow>
+          <x:RangeSelection>D4:D85</x:RangeSelection>
+         </x:Pane>
+        </x:Panes>
+        <x:DoNotDisplayGridlines/>
+        <x:ProtectContents>False</x:ProtectContents>
+        <x:ProtectObjects>False</x:ProtectObjects>
+        <x:ProtectScenarios>False</x:ProtectScenarios>
+        <x:Print>
+         <x:PaperSizeIndex>9</x:PaperSizeIndex>
+        </x:Print>
+       </x:WorksheetOptions>
+      </x:ExcelWorksheet>
+     </x:ExcelWorksheets>
+     <x:ProtectStructure>False</x:ProtectStructure>
+     <x:ProtectWindows>False</x:ProtectWindows>
+     <x:WindowHeight>9840</x:WindowHeight>
+     <x:WindowWidth>24000</x:WindowWidth>
+    </x:ExcelWorkbook>
+   </xml>
+  <![endif]-->
+ </head>
+ <body link="blue" vlink="purple">
+  <table width="2420" border="0" cellpadding="0" cellspacing="0" style='width:1815.00pt;border-collapse:collapse;table-layout:fixed;'>
+   <col width="37" style='mso-width-source:userset;mso-width-alt:1184;'/>
+   <col width="63" span="2" style='mso-width-source:userset;mso-width-alt:2016;'/>
+   <col width="143" style='mso-width-source:userset;mso-width-alt:4576;'/>
+   <col width="63" style='mso-width-source:userset;mso-width-alt:2016;'/>
+   <col width="89" style='mso-width-source:userset;mso-width-alt:2848;'/>
+   <col width="190" style='mso-width-source:userset;mso-width-alt:6080;'/>
+   <col width="288" style='mso-width-source:userset;mso-width-alt:9216;'/>
+   <col width="90" style='mso-width-source:userset;mso-width-alt:2880;'/>
+   <col width="63" style='mso-width-source:userset;mso-width-alt:2016;'/>
+   <col width="98" style='mso-width-source:userset;mso-width-alt:3136;'/>
+   <col width="97" style='mso-width-source:userset;mso-width-alt:3104;'/>
+   <col width="90" style='mso-width-source:userset;mso-width-alt:2880;'/>
+   <col width="151" style='mso-width-source:userset;mso-width-alt:4832;'/>
+   <col width="63" style='mso-width-source:userset;mso-width-alt:2016;'/>
+   <col width="76" style='mso-width-source:userset;mso-width-alt:2432;'/>
+   <col width="63" span="6" style='mso-width-source:userset;mso-width-alt:2016;'/>
+   <col width="90" style='mso-width-source:userset;mso-width-alt:2880;'/>
+   <col width="288" style='mso-width-source:userset;mso-width-alt:9216;'/>
+   <tr height="30" style='height:22.50pt;mso-height-source:userset;mso-height-alt:450;'>
+    <td class="xl65" height="30" width="2420" colspan="24" style='height:22.50pt;width:1815.00pt;border-right:.5pt solid windowtext;border-bottom:.5pt solid windowtext;' x:str>考生报名信息</td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl66" height="18" style='height:13.50pt;'></td>
+    <td colspan="22" style='mso-ignore:colspan;'></td>
+    <td class="xl68"></td>
+   </tr>
+   <tr height="18" style='height:13.50pt;'>
+    <td class="xl67" height="18" style='height:13.50pt;' x:str>序号</td>
+    <td class="xl67" x:str>考生姓名</td>
+    <td class="xl67" x:str>证件类型</td>
+    <td class="xl67" x:str>证件号码</td>
+    <td class="xl67" x:str>编程语言</td>
+    <td class="xl67" x:str>联系手机</td>
+    <td class="xl67" x:str>联系邮箱</td>
+    <td class="xl67" x:str>联系地址</td>
+    <td class="xl67" x:str>院校入学时间</td>
+    <td class="xl67" x:str>高校省份</td>
+    <td class="xl67" x:str>所在单位/学校</td>
+    <td class="xl67" x:str>学号</td>
+    <td class="xl67" x:str>团报单位</td>
+    <td class="xl67" x:str>报名时间</td>
+    <td class="xl67" x:str>报名类型</td>
+    <td class="xl67" x:str>报名状态</td>
+    <td class="xl67" x:str>缴费状态</td>
+    <td class="xl67" x:str>缴费时间</td>
+    <td class="xl67" x:str>缴费金额</td>
+    <td class="xl67" x:str>审核状态</td>
+    <td class="xl67" x:str>审核意见</td>
+    <td class="xl67" x:str>考生备注</td>
+    <td class="xl67" x:str>申请退款说明</td>
+    <td class="xl67" x:str>照片</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>1</td>
+    <td class="xl67" x:str>蓝凯豪</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>18767819660</td>
+    <td class="xl67" x:str>1027062060@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市玄武区孝陵卫200号南京理工大学</td>
+    <td class="xl67" x:str>2020-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>120106022618</td>
+    <td class="xl67" x:str>南理工自费团</td>
+    <td class="xl67" x:str>2022-12-01 20:05:25</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>未支付</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥200</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/b12bf9a3c7aa42de8d024af6ac2251e3.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>2</td>
+    <td class="xl67" x:str>赵博宇</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>ALL</td>
+    <td class="xl67" x:str>13994233097</td>
+    <td class="xl67" x:str>2754721319@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市玄武区孝陵卫街200号南京理工大学</td>
+    <td class="xl67" x:str>2021-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>921106840338</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-12-01 19:38:09</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/0501f05fd0db4de882dc903102cec4ff.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>3</td>
+    <td class="xl67" x:str>吴凯</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>19826177128</td>
+    <td class="xl67" x:str>213138823@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市南京理工大学</td>
+    <td class="xl67" x:str>2021-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>921106840232</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-12-01 18:25:03</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/b16867a052564be2b4cd3c31b158d1dd.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>4</td>
+    <td class="xl67" x:str>陆广宗</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>15296508116</td>
+    <td class="xl67" x:str>1394630044@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市玄武区孝陵卫200号</td>
+    <td class="xl67" x:str>2020-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920106840621</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-12-01 16:57:52</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>未提交报名</td>
+    <td class="xl67" x:str>未支付</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/c51155a7c61b40b18ca0dfeb28426669.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>5</td>
+    <td class="xl67" x:str>王杰</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>ALL</td>
+    <td class="xl67" x:str>15003532713</td>
+    <td class="xl67" x:str>987611676@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市玄武区孝陵卫200号</td>
+    <td class="xl67" x:str>2021-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>9211080N0242</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-12-01 15:39:49</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/8097b73b5a5a4517b941a18866e9ddc8.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>6</td>
+    <td class="xl67" x:str>王蓓</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>15150556529</td>
+    <td class="xl67" x:str>2169956817@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市玄武区孝陵卫200号南京理工大学</td>
+    <td class="xl67" x:str>2021-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>921106840503</td>
+    <td class="xl67" x:str>南理工自费团</td>
+    <td class="xl67" x:str>2022-12-01 14:36:02</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>报名成功</td>
+    <td class="xl67" x:str>已支付</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥200</td>
+    <td class="xl67" x:str>审核通过</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/005579c5377f4c26a253e1cf7d83284d.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>7</td>
+    <td class="xl67" x:str>马韬</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>18298883532</td>
+    <td class="xl67" x:str>2541204229@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市孝陵卫200号</td>
+    <td class="xl67" x:str>2021-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>9211080N0133</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-12-01 14:28:17</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/02e009ca7d184035acde93e72cc78274.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>8</td>
+    <td class="xl67" x:str>黄嘉腾</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>18251228565</td>
+    <td class="xl67" x:str>1747764080@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市南京理工大学</td>
+    <td class="xl67" x:str>2021-09-22</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>921106840320</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-12-01 12:50:40</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/8d39cb596ae14d8492e0b9c2843b5185.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>9</td>
+    <td class="xl67" x:str>郑玉良</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>15160187801</td>
+    <td class="xl67" x:str>1013277321@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市孝陵卫200号 南京理工大学 计算机<span style='display:none;'>科学与工程学院</span></td>
+    <td class="xl67" x:str>2020-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>9201160D0422</td>
+    <td class="xl67" x:str>南理工自费团</td>
+    <td class="xl67" x:str>2022-12-01 12:35:09</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>报名成功</td>
+    <td class="xl67" x:str>已支付</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥400</td>
+    <td class="xl67" x:str>审核通过</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/5a58839d1c5a425c9033c3433c03dedf.png</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>10</td>
+    <td class="xl67" x:str>李旖璇</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>ALL</td>
+    <td class="xl67" x:str>18151301577</td>
+    <td class="xl67" x:str>1927638152@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市孝陵卫街道200号南京理工大学</td>
+    <td class="xl67" x:str>2021-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>921106840305</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-12-01 12:22:12</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/9f0b4a5a0a8a45bebbbc42c7cfe56183.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>11</td>
+    <td class="xl67" x:str>毛钺洋</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>18014808825</td>
+    <td class="xl67" x:str>1311297219@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市高湖路61号</td>
+    <td class="xl67" x:str>2021-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>921106840619</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-12-01 12:13:11</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/4fac63715a3946a6a70bfa863d8e08ba.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>12</td>
+    <td class="xl67" x:str>梅淳</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>ALL</td>
+    <td class="xl67" x:str>18549995678</td>
+    <td class="xl67" x:str>meichun12ww@163.com</td>
+    <td class="xl67" x:str>江苏省南京市玄武区孝陵卫200</td>
+    <td class="xl67" x:str>2021-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>921106840327</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-12-01 11:59:29</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/927d33c4c6c74329be7c54f0bdfa0551.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>13</td>
+    <td class="xl67" x:str>李永乐</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>ALL</td>
+    <td class="xl67" x:str>17855714290</td>
+    <td class="xl67" x:str>2021511259@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市玄武区孝陵卫200号</td>
+    <td class="xl67" x:str>2021-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>921106840321</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-12-01 11:52:27</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/2aaf160a93374fd6b963caf67536030f.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>14</td>
+    <td class="xl67" x:str>谢诗卉</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>ALL</td>
+    <td class="xl67" x:str>15959926387</td>
+    <td class="xl67" x:str>3315872363@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市玄武区孝陵卫街道200号</td>
+    <td class="xl67" x:str>2021-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>921103860510</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-12-01 11:50:22</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/5edc8d3ebf464c9cb92b9ee9098f5d39.png</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>15</td>
+    <td class="xl67" x:str>王松</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>18786531628</td>
+    <td class="xl67" x:str>gz_wangsong@foxmail.com</td>
+    <td class="xl67" x:str>江苏省南京市玄武区孝陵卫街200号南京理工大学</td>
+    <td class="xl67" x:str>2020-09-09</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920106840429</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-12-01 11:45:24</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/40f70c72068844909a12cf9779fa5f4a.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>16</td>
+    <td class="xl67" x:str>方识源</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>ALL</td>
+    <td class="xl67" x:str>13937747323</td>
+    <td class="xl67" x:str>2950066972@qq.com</td>
+    <td class="xl67" x:str>河南省南阳市西峡县五里桥镇封店村</td>
+    <td class="xl67" x:str>2021-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>921106840314</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-12-01 11:45:06</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/fc3f2cb5b0314474a698765e126b1006.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>17</td>
+    <td class="xl67" x:str>陈婷</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>ALL</td>
+    <td class="xl67" x:str>18850236809</td>
+    <td class="xl67" x:str>1746371268@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市玄武区孝陵卫200号南京理工大学</td>
+    <td class="xl67" x:str>2021-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>921106840303</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-12-01 11:40:45</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/96e179e530c2404b828b24a6b6fc3549.JPG</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>18</td>
+    <td class="xl67" x:str>陆治国</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>18168039625</td>
+    <td class="xl67" x:str>2467307853@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市南京理工大学</td>
+    <td class="xl67" x:str>2020-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>9201080N0236</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-12-01 11:35:57</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/fecbd60c742e4224b4dbf21acd666ce7.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>19</td>
+    <td class="xl67" x:str>邓龙康</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>19958981028</td>
+    <td class="xl67" x:str>2788251040@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市玄武区孝陵卫街道200号南京理工大<span style='display:none;'>学</span></td>
+    <td class="xl67" x:str>2021-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>9211010E0112</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-12-01 11:24:03</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/c258011ecfb34d58a2c50856e063b759.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>20</td>
+    <td class="xl67" x:str>张宇帆</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>13707249019</td>
+    <td class="xl67" x:str>1084502522@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市玄武区孝陵卫街道200号南京理工大<span style='display:none;'>学</span></td>
+    <td class="xl67" x:str>2021-09-21</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>921103860344</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-12-01 11:23:58</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/f43930d60d6e483c9fd34c1ea2160a52.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>21</td>
+    <td class="xl67" x:str>黄河</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>13357823465</td>
+    <td class="xl67" x:str>2276797323@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市南京理工大学</td>
+    <td class="xl67" x:str>2021-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920106840519</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-12-01 11:21:37</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/0e3a6d0d81a54d5e943511bbd319ae2c.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>22</td>
+    <td class="xl67" x:str>王一涵</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>ALL</td>
+    <td class="xl67" x:str>18106278586</td>
+    <td class="xl67" x:str>2320086031@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市孝陵卫200号南京理工大学</td>
+    <td class="xl67" x:str>2021-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>921107810232</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-12-01 11:21:02</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/8c2b75d61bb44180ad413660066954a2.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>23</td>
+    <td class="xl67" x:str>王尧勇</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>18857516597</td>
+    <td class="xl67" x:str>wangyaoyong@njust.edu.cn</td>
+    <td class="xl67" x:str>江苏省南京市南京理工大学</td>
+    <td class="xl67" x:str>2020-12-09</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>9201040G0833</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-12-01 11:20:10</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/943b9b02c69b490ba8f3d306a7fea5a6.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>24</td>
+    <td class="xl67" x:str>王国熙</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>ALL</td>
+    <td class="xl67" x:str>18567185762</td>
+    <td class="xl67" x:str>1965657489@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市南京理工大学30舍</td>
+    <td class="xl67" x:str>2021-09-21</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>9211080N0241</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-12-01 11:16:45</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/fa4bba5615fd4058997d01fa6fb9db87.jpeg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>25</td>
+    <td class="xl67" x:str>丁宗健</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>18334204268</td>
+    <td class="xl67" x:str>3262279103@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市玄武区孝陵卫街道200号</td>
+    <td class="xl67" x:str>2021-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>921106840511</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-12-01 11:08:11</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/12f17713c00141868817dd4f97be5427.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>26</td>
+    <td class="xl67" x:str>刘文啸</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>13912405917</td>
+    <td class="xl67" x:str>1783881096@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市玄武区孝陵卫南京理工大学</td>
+    <td class="xl67" x:str>2020-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920106840224</td>
+    <td class="xl67" x:str>南理工自费团</td>
+    <td class="xl67" x:str>2022-12-01 10:58:04</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>报名成功</td>
+    <td class="xl67" x:str>已支付</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥400</td>
+    <td class="xl67" x:str>审核通过</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/e0fdc2fd46f6446ba6620e603a8f8c6b.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>27</td>
+    <td class="xl67" x:str>吴其乐</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>13585080121</td>
+    <td class="xl67" x:str>2904665113@qq.com</td>
+    <td class="xl67" x:str>江苏省无锡市江阴市阳光国际花园12幢101室</td>
+    <td class="xl67" x:str>2021-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>921106840130</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-12-01 10:52:01</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>未提交报名</td>
+    <td class="xl67" x:str>未支付</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/839d2d938f434ba0a4ab28691e18d34c.jpeg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>28</td>
+    <td class="xl67" x:str>肖远筝</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>18005132191</td>
+    <td class="xl67" x:str>1367710487@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市玄武区孝陵卫街200号</td>
+    <td class="xl67" x:str>2021-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>921106840607</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-12-01 10:51:04</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/5574be44143942028e5476ea295e5459.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>29</td>
+    <td class="xl67" x:str>吴威</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>17805853616</td>
+    <td class="xl67" x:str>2327625658@qq.com</td>
+    <td class="xl67" x:str>浙江省绍兴市越城区袍江天一小区</td>
+    <td class="xl67" x:str>2021-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>9211010E0141</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-12-01 10:50:03</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/cbec17807366474e89be47558fcb1721.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>30</td>
+    <td class="xl67" x:str>郭锡宣</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>13938750027</td>
+    <td class="xl67" x:str>631940254@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市孝陵卫街200号南京理工大学</td>
+    <td class="xl67" x:str>2020-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>9201080N0219</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-12-01 10:23:42</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/b61838630dd64ed3acbce84909848628.JPG</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>31</td>
+    <td class="xl67" x:str>张雨菲</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>19816523713</td>
+    <td class="xl67" x:str>1281534293@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市玄武区孝陵卫200号南京理工大学</td>
+    <td class="xl67" x:str>2020-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920106840610</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-12-01 10:20:00</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/3d856d9df92242f9ada8844332a0403d.jpeg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>32</td>
+    <td class="xl67" x:str>刘喆</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>18771648289</td>
+    <td class="xl67" x:str>209791687@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市南京理工大学</td>
+    <td class="xl67" x:str>2020-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920113370114</td>
+    <td class="xl67" x:str>南理工自费团</td>
+    <td class="xl67" x:str>2022-12-01 01:46:51</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>报名成功</td>
+    <td class="xl67" x:str>已支付</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥200</td>
+    <td class="xl67" x:str>审核通过</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/a13c012976084112b31d96d7fd3d47a0.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>33</td>
+    <td class="xl67" x:str>李海龙</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>ALL</td>
+    <td class="xl67" x:str>17380473936</td>
+    <td class="xl67" x:str>208827435@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市孝陵卫200号南京理工大学</td>
+    <td class="xl67" x:str>2019-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920106840520</td>
+    <td class="xl67" x:str>南理工自费团</td>
+    <td class="xl67" x:str>2022-12-01 00:16:55</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>报名成功</td>
+    <td class="xl67" x:str>已支付</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥200</td>
+    <td class="xl67" x:str>审核通过</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/f9213017a2144c5682f6bc5e4338b561.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>34</td>
+    <td class="xl67" x:str>吕储标</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>13788800539</td>
+    <td class="xl67" x:str>2664159385@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市玄武区孝陵卫街道200号南京理工大<span style='display:none;'>学</span></td>
+    <td class="xl67" x:str>2020-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920106840129</td>
+    <td class="xl67" x:str>南理工自费团</td>
+    <td class="xl67" x:str>2022-12-01 00:11:43</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>报名成功</td>
+    <td class="xl67" x:str>已支付</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥400</td>
+    <td class="xl67" x:str>审核通过</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/5c2f69e6cfaf4cb289c7d5e80d930b0c.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>35</td>
+    <td class="xl67" x:str>权赫峰</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>15010097032</td>
+    <td class="xl67" x:str>3199602587@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市孝陵卫街道200号南京理工大学</td>
+    <td class="xl67" x:str>2020-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920106840131</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-11-30 23:57:05</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/06bbb98c6427425297341ec4ca608c5c.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>36</td>
+    <td class="xl67" x:str>董日昇</td>
+    <td class="xl67" x:str>护照</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>15768268016</td>
+    <td class="xl67" x:str>3055714662@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市玄武区孝陵卫南京理工大学</td>
+    <td class="xl67" x:str>2019-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>919158840105</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-11-30 23:36:34</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/4542495094164721b5e28de663238c14.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>37</td>
+    <td class="xl67" x:str>唐瑞勋</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>19982586962</td>
+    <td class="xl67" x:str>271307545@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市孝陵卫200号南京理工大学学生第十<span style='display:none;'>三宿舍215室</span></td>
+    <td class="xl67" x:str>2024-06-30</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920106840425</td>
+    <td class="xl67" x:str>南理工自费团</td>
+    <td class="xl67" x:str>2022-11-30 23:32:41</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>报名成功</td>
+    <td class="xl67" x:str>已支付</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥200</td>
+    <td class="xl67" x:str>审核通过</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/83715e6ef5f145cab0c7deec8f759cc6.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>38</td>
+    <td class="xl67" x:str>孔宇轩</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>18221095220</td>
+    <td class="xl67" x:str>2856525619@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市南京理工大学</td>
+    <td class="xl67" x:str>2020-09-07</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920106840125</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-11-30 23:25:28</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/22c43292350948f399cbc06f1a25abd3.png</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>39</td>
+    <td class="xl67" x:str>安俊宇</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>ALL</td>
+    <td class="xl67" x:str>18646832999</td>
+    <td class="xl67" x:str>2358724070@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市江苏省南京市玄武区南京理工大学</td>
+    <td class="xl67" x:str>2020-09-07</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920106840112</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-11-30 23:20:35</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/10b06c4538be4740b4c395c9a9d829d3.JPG</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>40</td>
+    <td class="xl67" x:str>修国栋</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>13520534646</td>
+    <td class="xl67" x:str>1811609338@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市玄武区孝陵卫200号南京理工大学</td>
+    <td class="xl67" x:str>2019-08-25</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>919106840344</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-11-30 22:59:36</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/ecc8540468924e9cafcf4abed8a17b49.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>41</td>
+    <td class="xl67" x:str>张思源</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>19145538639</td>
+    <td class="xl67" x:str>532678815@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市孝陵卫街200号</td>
+    <td class="xl67" x:str>2022-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>922106840651</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-11-30 22:57:11</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>未提交报名</td>
+    <td class="xl67" x:str>未支付</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/5386246103844e84bda88d392310802e.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>42</td>
+    <td class="xl67" x:str>王国伟</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>18454493601</td>
+    <td class="xl67" x:str>1398447160@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市江苏省南京市, 玄武区孝陵卫街道</td>
+    <td class="xl67" x:str>2019-08-25</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>919106840634</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-11-30 22:55:07</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/9598241702174f12baef9bae6b90f19e.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>43</td>
+    <td class="xl67" x:str>崔宇航</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>18962491920</td>
+    <td class="xl67" x:str>626222937@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市玄武区孝陵卫街道200号南京理工大<span style='display:none;'>学</span></td>
+    <td class="xl67" x:str>2020-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920106840316</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-11-30 22:47:26</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/2bf7c343d5eb4ee3b5ba6418e2f01e83.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>44</td>
+    <td class="xl67" x:str>孙雪婷</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>18951581411</td>
+    <td class="xl67" x:str>312236512@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市南京理工大学</td>
+    <td class="xl67" x:str>2020-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920106840309</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-11-30 22:40:58</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/3d63cee95cc54218b0d79f1cd9a89353.png</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>45</td>
+    <td class="xl67" x:str>黄梓颐</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>18957869936</td>
+    <td class="xl67" x:str>956499039@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市南京理工大学</td>
+    <td class="xl67" x:str>2020-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920106840103</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-11-30 22:40:13</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/dbbf2efd11d2485aaf8e977e816ed738.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>46</td>
+    <td class="xl67" x:str>李洁</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>15000400633</td>
+    <td class="xl67" x:str>2572320145@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市孝陵卫街道200号南京理工大学</td>
+    <td class="xl67" x:str>2020-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920106840303</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-11-30 22:39:28</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/73e1aeaa158d4590a3e8523b3b634e75.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>47</td>
+    <td class="xl67" x:str>邹王同舟</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>15298853620</td>
+    <td class="xl67" x:str>805555122@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市南京理工大学</td>
+    <td class="xl67" x:str>2020-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920106840244</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-11-30 22:30:48</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/b429097cf9ed482dbe5add1678f06d18.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>48</td>
+    <td class="xl67" x:str>黄宏睿</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>18915330302</td>
+    <td class="xl67" x:str>1371088392@qq.com</td>
+    <td class="xl67" x:str>江苏省无锡市锡山区羊尖五洲国际20栋104室</td>
+    <td class="xl67" x:str>2020-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920106840417</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-11-30 22:27:07</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/2b8be87507f34d89bf3ae99800467e16.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>49</td>
+    <td class="xl67" x:str>查彬</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>19156614306</td>
+    <td class="xl67" x:str>1211014706@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市南京理工大学</td>
+    <td class="xl67" x:str>2020-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920106840211</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-11-30 22:26:38</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/de7cd0caad9344b1b14140d7851c4440.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>50</td>
+    <td class="xl67" x:str>金珏卫</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>15868077357</td>
+    <td class="xl67" x:str>420270597@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市南京理工大学</td>
+    <td class="xl67" x:str>2020-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920103860123</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-11-30 22:22:14</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/719447a040e841d281c6cd9580fbca6f.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>51</td>
+    <td class="xl67" x:str>韩泉</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>19907248601</td>
+    <td class="xl67" x:str>2636948597@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市江苏省南京市玄武区南京理工大学</td>
+    <td class="xl67" x:str>2020-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920106840504</td>
+    <td class="xl67" x:str>南理工自费团</td>
+    <td class="xl67" x:str>2022-11-30 22:20:11</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>报名成功</td>
+    <td class="xl67" x:str>已支付</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥200</td>
+    <td class="xl67" x:str>审核通过</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/ce511571c8e74278bd08a8a2c735aad1.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>52</td>
+    <td class="xl67" x:str>曹敏君</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>18351308538</td>
+    <td class="xl67" x:str>1696853727@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市玄武区孝陵卫街道200号南京理工大<span style='display:none;'>学</span></td>
+    <td class="xl67" x:str>2020-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920106840402</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-11-30 22:11:54</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/b0397b88fa554da39cf32c63f4f67fee.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>53</td>
+    <td class="xl67" x:str>尤淇</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>13961892180</td>
+    <td class="xl67" x:str>yqs112358@outlook.com</td>
+    <td class="xl67" x:str>江苏省南京市玄武区孝陵卫街道200号南京理工大<span style='display:none;'>学</span></td>
+    <td class="xl67" x:str>2020-09-08</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920000720223</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-11-30 22:08:11</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/6ae6c2dc61824e648bd3ae71da26ece0.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>54</td>
+    <td class="xl67" x:str>宁贝晨</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>15895866603</td>
+    <td class="xl67" x:str>ningbeichen6@126.com</td>
+    <td class="xl67" x:str>江苏省南京市孝陵卫200号南京理工大学</td>
+    <td class="xl67" x:str>2020-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920113090122</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-11-30 22:06:42</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/5c0c5693f02c4fa3987a13ce7f654949.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>55</td>
+    <td class="xl67" x:str>吴国伟</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>15722817529</td>
+    <td class="xl67" x:str>2412423105@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市玄武区孝陵卫200号南京理工大学</td>
+    <td class="xl67" x:str>2020-09-09</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920106840431</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-11-30 22:03:52</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/62373f740c334f91a1c70be20bd79e0a.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>56</td>
+    <td class="xl67" x:str>冉德发</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>18285928217</td>
+    <td class="xl67" x:str>ranshens@foxmail.com</td>
+    <td class="xl67" x:str>江苏省南京市玄武区孝陵卫200号南京理工大学</td>
+    <td class="xl67" x:str>2020-09-10</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>9201040G0332</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-11-30 22:00:17</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/8500a4da8a134d3792f48bfcbeda09c8.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>57</td>
+    <td class="xl67" x:str>沈豪杰</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>19857137829</td>
+    <td class="xl67" x:str>2302679615@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市玄武区孝陵卫街道200号</td>
+    <td class="xl67" x:str>2020-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920106840132</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-11-30 21:59:16</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/30651ef4939545799bd2563aa329d5b1.JPG</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>58</td>
+    <td class="xl67" x:str>裘克凡</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>19812408456</td>
+    <td class="xl67" x:str>2431556809@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市玄武区孝陵卫街200号</td>
+    <td class="xl67" x:str>2020-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920106840227</td>
+    <td class="xl67" x:str>南理工自费团</td>
+    <td class="xl67" x:str>2022-11-30 21:58:43</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>报名成功</td>
+    <td class="xl67" x:str>已支付</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥200</td>
+    <td class="xl67" x:str>审核通过</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/c4eea8ab55824b4dacff0ae8119520b3.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>59</td>
+    <td class="xl67" x:str>邵文腾</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>15340999944</td>
+    <td class="xl67" x:str>1401995874@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市玄武区孝陵卫街道200号南京理工大<span style='display:none;'>学</span></td>
+    <td class="xl67" x:str>2020-09-10</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>9201160D0435</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-11-30 21:53:08</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/009f781f44e04f518c74d5f64525ab9a.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>60</td>
+    <td class="xl67" x:str>何敏蕾</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>13816518385</td>
+    <td class="xl67" x:str>he13816518385@163.com</td>
+    <td class="xl67" x:str>江苏省南京市南京理工大学</td>
+    <td class="xl67" x:str>2020-09-09</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>9201040G0804</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-11-30 21:51:57</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/8afa1cc495ee433e97fc8b5bd000744f.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>61</td>
+    <td class="xl67" x:str>朱天骐</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>15062424851</td>
+    <td class="xl67" x:str>clsx200801zhutq@126.com</td>
+    <td class="xl67" x:str>江苏省苏州市工业园区新未来花园风尚38幢1204室</td>
+    <td class="xl67" x:str>2020-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920106840243</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-11-30 21:50:37</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/bf10971297f44bad80146c21eab2cc46.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>62</td>
+    <td class="xl67" x:str>邹文豪</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>15061110785</td>
+    <td class="xl67" x:str>2695982243@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市江苏省南京市玄武区</td>
+    <td class="xl67" x:str>2020-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920106840344</td>
+    <td class="xl67" x:str>南理工自费团</td>
+    <td class="xl67" x:str>2022-11-30 21:50:25</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>报名成功</td>
+    <td class="xl67" x:str>已支付</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥200</td>
+    <td class="xl67" x:str>审核通过</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/a2d1eed26c96464eaa5b7e73f48e8b4b.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>63</td>
+    <td class="xl67" x:str>司徒任远</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>15195859549</td>
+    <td class="xl67" x:str>2251054600@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市江宁区东山街道明月贵都花园1幢802</td>
+    <td class="xl67" x:str>2020-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920106840229</td>
+    <td class="xl67" x:str>南理工自费团</td>
+    <td class="xl67" x:str>2022-11-30 21:49:43</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>报名成功</td>
+    <td class="xl67" x:str>已支付</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥400</td>
+    <td class="xl67" x:str>审核通过</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/bc1d1304208b4ab78520bb128bc2a14d.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>64</td>
+    <td class="xl67" x:str>郭睿</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>Java</td>
+    <td class="xl67" x:str>18805931985</td>
+    <td class="xl67" x:str>2606807913@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市南京理工大学</td>
+    <td class="xl67" x:str>2020-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920106840516</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-11-30 21:48:14</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/a10aa360d5774574afd36e6afa16460f.jpeg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>65</td>
+    <td class="xl67" x:str>姚中屹</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>13770556960</td>
+    <td class="xl67" x:str>18686063209@163.com</td>
+    <td class="xl67" x:str>江苏省南京市南京理工大学</td>
+    <td class="xl67" x:str>2020-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920106840336</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-11-30 21:45:31</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/0a1bc56dd3374044a5eab0a1e7808bfa.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>66</td>
+    <td class="xl67" x:str>康家乐</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>13770670093</td>
+    <td class="xl67" x:str>2847956286@qq.com</td>
+    <td class="xl67" x:str>江苏省苏州市吴中区横泾镇中兴路168号12幢101</td>
+    <td class="xl67" x:str>2020-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920106840419</td>
+    <td class="xl67" x:str>南理工自费团</td>
+    <td class="xl67" x:str>2022-11-30 21:45:30</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>报名成功</td>
+    <td class="xl67" x:str>已支付</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥400</td>
+    <td class="xl67" x:str>审核通过</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/4bed90501caf405da81d55ac19a74786.JPG</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>67</td>
+    <td class="xl67" x:str>刘世杰</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>ALL</td>
+    <td class="xl67" x:str>17726484021</td>
+    <td class="xl67" x:str>drdajie@gmail.com</td>
+    <td class="xl67" x:str>江苏省南京市孝陵卫200号南京理工大学82舍</td>
+    <td class="xl67" x:str>2020-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>120106010686</td>
+    <td class="xl67" x:str>南理工自费团</td>
+    <td class="xl67" x:str>2022-11-30 21:43:51</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>报名成功</td>
+    <td class="xl67" x:str>已支付</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥400</td>
+    <td class="xl67" x:str>审核通过</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/4d985ea1762742fd97a85c65b6efd457.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>68</td>
+    <td class="xl67" x:str>王涵</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>17312300796</td>
+    <td class="xl67" x:str>1260430837@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市玄武区孝陵卫街道200号南京理工大<span style='display:none;'>学</span></td>
+    <td class="xl67" x:str>2020-09-10</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920106840428</td>
+    <td class="xl67" x:str>南理工自费团</td>
+    <td class="xl67" x:str>2022-11-30 21:43:35</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>报名成功</td>
+    <td class="xl67" x:str>已支付</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥200</td>
+    <td class="xl67" x:str>审核通过</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/07f1c669e8b04ce3a2a902a29eb30592.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>69</td>
+    <td class="xl67" x:str>胡灵韵</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>17788385568</td>
+    <td class="xl67" x:str>945263430@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市孝陵卫街道200号南京理工大学</td>
+    <td class="xl67" x:str>2020-09-09</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920106840603</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-11-30 21:43:18</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/bb48322cc8f540609ea488d9aeaf67bb.png</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>70</td>
+    <td class="xl67" x:str>俞成杰</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>18012297015</td>
+    <td class="xl67" x:str>2584941823@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市玄武区孝陵卫街道200号</td>
+    <td class="xl67" x:str>2020-09-10</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920106840440</td>
+    <td class="xl67" x:str>南理工自费团</td>
+    <td class="xl67" x:str>2022-11-30 21:43:10</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>报名成功</td>
+    <td class="xl67" x:str>已支付</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥400</td>
+    <td class="xl67" x:str>审核通过</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/007d181b46074cc58a2a7becec99be58.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>71</td>
+    <td class="xl67" x:str>刘子豪</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>18306750265</td>
+    <td class="xl67" x:str>1502440516@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市孝陵卫200</td>
+    <td class="xl67" x:str>2020-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920113370210</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-11-30 21:42:46</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已取消报名</td>
+    <td class="xl67" x:str>未支付</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/62c3983317e14cc18f85324029d85306.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>72</td>
+    <td class="xl67" x:str>周明磊</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>15867661612</td>
+    <td class="xl67" x:str>1474033507@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市玄武区孝陵卫200号南京理工大学</td>
+    <td class="xl67" x:str>2020-09-10</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920106840341</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-11-30 21:42:25</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/bf72bfbb3edf47768c76b0c5c1e1703e.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>73</td>
+    <td class="xl67" x:str>林思佳</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>17359196664</td>
+    <td class="xl67" x:str>2318988232@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市江苏省南京市玄武区孝陵卫街200号<span style='display:none;'>南京理工大学</span></td>
+    <td class="xl67" x:str>2020-09-07</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920106840204</td>
+    <td class="xl67" x:str>南理工自费团</td>
+    <td class="xl67" x:str>2022-11-30 21:42:16</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>报名成功</td>
+    <td class="xl67" x:str>已支付</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥400</td>
+    <td class="xl67" x:str>审核通过</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/adea8a619b7648e5bf3efd1ca4d041c5.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>74</td>
+    <td class="xl67" x:str>崔元亮</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>15152710803</td>
+    <td class="xl67" x:str>moxcoot@icloud.com</td>
+    <td class="xl67" x:str>江苏省南京市孝陵卫200号南京理工大学</td>
+    <td class="xl67" x:str>2020-09-10</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920106840414</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>2022-11-30 21:39:20</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥50</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/df2c926e27124fdca96b8cd16dd5ca74.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>75</td>
+    <td class="xl67" x:str>周昕阳</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>Java</td>
+    <td class="xl67" x:str>18260066551</td>
+    <td class="xl67" x:str>18260066551@163.com</td>
+    <td class="xl67" x:str>江苏省南京市孝陵卫街道200号南京理工大学</td>
+    <td class="xl67" x:str>2020-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>120106010794</td>
+    <td class="xl67" x:str>南理工自费团</td>
+    <td class="xl67" x:str>2022-11-30 21:38:15</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>未支付</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥400</td>
+    <td class="xl67" x:str>待审核</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/90039b9003224522add03a72685ab8b3.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>76</td>
+    <td class="xl67" x:str>满达</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>15560391726</td>
+    <td class="xl67" x:str>15049936706@163.com</td>
+    <td class="xl67" x:str>江苏省南京市南京理工大学</td>
+    <td class="xl67" x:str>2019-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>919106840230</td>
+    <td class="xl67" x:str>南理工自费团</td>
+    <td class="xl67" x:str>2022-11-29 20:31:59</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>报名成功</td>
+    <td class="xl67" x:str>已支付</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥400</td>
+    <td class="xl67" x:str>审核通过</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/284ace87641a43bc801b0efefb621da1.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>77</td>
+    <td class="xl67" x:str>沈岸</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>19850700003</td>
+    <td class="xl67" x:str>3471591766@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市玄武区孝陵卫200号南京理工大学</td>
+    <td class="xl67" x:str>2022-09-02</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>122106010706</td>
+    <td class="xl67" x:str>南理工自费团</td>
+    <td class="xl67" x:str>2022-11-28 15:50:09</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>未提交报名</td>
+    <td class="xl67" x:str>未支付</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>审核通过</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/05a0731fc09c4d578e104d2fcfd8062b.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>78</td>
+    <td class="xl67" x:str>符子悦</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>18976929221</td>
+    <td class="xl67" x:str>1445257349@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市南京理工大学28舍</td>
+    <td class="xl67" x:str>2019-08-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>919106840517</td>
+    <td class="xl67" x:str>南理工自费团</td>
+    <td class="xl67" x:str>2022-11-27 23:13:14</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>已提交报名</td>
+    <td class="xl67" x:str>缴费中</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥400</td>
+    <td class="xl67" x:str>审核通过</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/63bbef7447cd48ddabc9acab59b00917.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>79</td>
+    <td class="xl67" x:str>张怀远</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>18015301399</td>
+    <td class="xl67" x:str>1502111280@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市南京理工大学</td>
+    <td class="xl67" x:str>2020-09-09</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920000720124</td>
+    <td class="xl67" x:str>南理工自费团</td>
+    <td class="xl67" x:str>2022-11-27 14:53:48</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>报名成功</td>
+    <td class="xl67" x:str>已支付</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥400</td>
+    <td class="xl67" x:str>审核通过</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/4f5ce5e78b964f28b4ddd9a70b0bafcc.JPEG</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>80</td>
+    <td class="xl67" x:str>尹浩</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>18136627660</td>
+    <td class="xl67" x:str>1436905160@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市南京市区孝陵卫200号</td>
+    <td class="xl67" x:str>2020-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>920000720123</td>
+    <td class="xl67" x:str>南理工自费团</td>
+    <td class="xl67" x:str>2022-11-26 16:02:25</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>报名成功</td>
+    <td class="xl67" x:str>已支付</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥200</td>
+    <td class="xl67" x:str>审核通过</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/a59d38de73454025b0528c429186bb2c.jpg</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>81</td>
+    <td class="xl67" x:str>邱耀鑫</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>15359295570</td>
+    <td class="xl67" x:str>1780284652@qq.com</td>
+    <td class="xl67" x:str>江苏省南京市孝陵卫街200号</td>
+    <td class="xl67" x:str>2022-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>922000720220</td>
+    <td class="xl67" x:str>南理工自费团</td>
+    <td class="xl67" x:str>2022-11-23 09:01:28</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>报名成功</td>
+    <td class="xl67" x:str>已支付</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥400</td>
+    <td class="xl67" x:str>审核通过</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/cf7ecb04d0bb40a087618f399c3c987b.JPG</td>
+   </tr>
+   <tr height="35" style='height:26.25pt;mso-height-source:userset;mso-height-alt:525;'>
+    <td class="xl67" height="35" style='height:26.25pt;' x:str>82</td>
+    <td class="xl67" x:str>顾晨旭</td>
+    <td class="xl67" x:str>身份证</td>
+    <td class="xl67"></td>
+    <td class="xl67" x:str>C/C++</td>
+    <td class="xl67" x:str>19816334330</td>
+    <td class="xl67" x:str>njustgcx@126.com</td>
+    <td class="xl67" x:str>江苏省南京市玄武区孝陵卫200号南京理工大学</td>
+    <td class="xl67" x:str>2019-09-01</td>
+    <td class="xl67" x:str>江苏省</td>
+    <td class="xl67" x:str>南京理工大学</td>
+    <td class="xl67" x:str>919106840303</td>
+    <td class="xl67" x:str>南理工自费团</td>
+    <td class="xl67" x:str>2022-11-22 13:51:40</td>
+    <td class="xl67" x:str>团体</td>
+    <td class="xl67" x:str>报名成功</td>
+    <td class="xl67" x:str>已支付</td>
+    <td class="xl67" x:str>---</td>
+    <td class="xl67" x:str>￥400</td>
+    <td class="xl67" x:str>审核通过</td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl69" x:str></td>
+    <td class="xl70" x:str>signup/81e7d270feac479d8da245d982f5fce1.jpg</td>
+   </tr>
+   <![if supportMisalignedColumns]>
+    <tr width="0" style='display:none;'>
+     <td width="37" style='width:28;'></td>
+     <td width="63" style='width:47;'></td>
+     <td width="143" style='width:107;'></td>
+     <td width="63" style='width:47;'></td>
+     <td width="89" style='width:67;'></td>
+     <td width="190" style='width:143;'></td>
+     <td width="288" style='width:216;'></td>
+     <td width="90" style='width:68;'></td>
+     <td width="63" style='width:47;'></td>
+     <td width="98" style='width:74;'></td>
+     <td width="97" style='width:73;'></td>
+     <td width="90" style='width:68;'></td>
+     <td width="151" style='width:113;'></td>
+     <td width="63" style='width:47;'></td>
+     <td width="76" style='width:57;'></td>
+     <td width="63" style='width:47;'></td>
+     <td width="90" style='width:68;'></td>
+     <td width="288" style='width:216;'></td>
+    </tr>
+   <![endif]>
+  </table>
+ </body>
+</html>

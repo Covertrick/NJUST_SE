@@ -1,0 +1,192 @@
+<mxfile host="65bd71144e">
+    <diagram id="yJnYUznsEkprNkKw4SGp" name="第 1 页">
+        <mxGraphModel dx="1737" dy="1113" grid="0" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1600" pageHeight="900" background="#ffffff" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="4" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=17;fontColor=#030303;strokeColor=#030303;strokeWidth=2;" edge="1" parent="1" source="2" target="3">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="2" value="&lt;font style=&quot;font-size: 17px;&quot; color=&quot;#030303&quot;&gt;检测人员&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#030303;strokeWidth=2;" vertex="1" parent="1">
+                    <mxGeometry x="155" y="296" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="7" style="edgeStyle=none;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;strokeColor=#030303;strokeWidth=2;fontSize=17;fontColor=#030303;startArrow=classic;startFill=1;endArrow=none;endFill=0;" edge="1" parent="1" source="3">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="629" y="436" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="13" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#030303;strokeWidth=2;fontSize=17;fontColor=#030303;startArrow=none;startFill=0;endArrow=classic;endFill=1;" edge="1" parent="1" source="3" target="12">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="3" value="关键字搜索" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#030303;strokeWidth=2;fontSize=17;fontColor=#030303;fillColor=#FFFFFF;" vertex="1" parent="1">
+                    <mxGeometry x="473" y="268.5" width="115" height="115" as="geometry"/>
+                </mxCell>
+                <mxCell id="5" value="输入关键字" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=17;fontColor=#030303;" vertex="1" parent="1">
+                    <mxGeometry x="314" y="291" width="103" height="32" as="geometry"/>
+                </mxCell>
+                <mxCell id="8" value="项目库" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=17;fontColor=#030303;" vertex="1" parent="1">
+                    <mxGeometry x="621" y="430" width="69" height="32" as="geometry"/>
+                </mxCell>
+                <mxCell id="9" value="" style="endArrow=none;html=1;strokeColor=#030303;strokeWidth=2;fontSize=17;fontColor=#030303;" edge="1" parent="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="627" y="456" as="sourcePoint"/>
+                        <mxPoint x="684" y="456" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="10" value="" style="endArrow=none;html=1;strokeColor=#030303;strokeWidth=2;fontSize=17;fontColor=#030303;" edge="1" parent="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="627" y="467" as="sourcePoint"/>
+                        <mxPoint x="684" y="467" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="12" value="主页" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#030303;strokeWidth=2;fontSize=17;fontColor=#030303;fillColor=#FFFFFF;" vertex="1" parent="1">
+                    <mxGeometry x="750" y="296" width="103" height="58" as="geometry"/>
+                </mxCell>
+                <mxCell id="14" value="显示信息" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=17;fontColor=#030303;" vertex="1" parent="1">
+                    <mxGeometry x="619" y="287" width="86" height="32" as="geometry"/>
+                </mxCell>
+                <mxCell id="15" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=17;fontColor=#030303;strokeColor=#030303;strokeWidth=2;" edge="1" parent="1" source="16" target="19">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="16" value="&lt;font style=&quot;font-size: 17px;&quot; color=&quot;#030303&quot;&gt;支持人员&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#030303;strokeWidth=2;" vertex="1" parent="1">
+                    <mxGeometry x="152" y="41.5" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="17" style="edgeStyle=none;html=1;exitX=1;exitY=1;exitDx=0;exitDy=0;strokeColor=#030303;strokeWidth=2;fontSize=17;fontColor=#030303;startArrow=none;startFill=0;endArrow=classic;endFill=1;" edge="1" parent="1" source="19">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="626" y="181.5" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="18" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#030303;strokeWidth=2;fontSize=17;fontColor=#030303;startArrow=none;startFill=0;endArrow=classic;endFill=1;" edge="1" parent="1" source="19" target="24">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="19" value="项目上传" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#030303;strokeWidth=2;fontSize=17;fontColor=#030303;fillColor=#FFFFFF;" vertex="1" parent="1">
+                    <mxGeometry x="470" y="14" width="115" height="115" as="geometry"/>
+                </mxCell>
+                <mxCell id="20" value="上传项目" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=17;fontColor=#030303;" vertex="1" parent="1">
+                    <mxGeometry x="320" y="36.5" width="86" height="32" as="geometry"/>
+                </mxCell>
+                <mxCell id="21" value="项目库" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=17;fontColor=#030303;" vertex="1" parent="1">
+                    <mxGeometry x="618" y="175.5" width="69" height="32" as="geometry"/>
+                </mxCell>
+                <mxCell id="22" value="" style="endArrow=none;html=1;strokeColor=#030303;strokeWidth=2;fontSize=17;fontColor=#030303;" edge="1" parent="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="624" y="201.5" as="sourcePoint"/>
+                        <mxPoint x="681" y="201.5" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="23" value="" style="endArrow=none;html=1;strokeColor=#030303;strokeWidth=2;fontSize=17;fontColor=#030303;" edge="1" parent="1">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="624" y="212.5" as="sourcePoint"/>
+                        <mxPoint x="681" y="212.5" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="24" value="主页" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#030303;strokeWidth=2;fontSize=17;fontColor=#030303;fillColor=#FFFFFF;" vertex="1" parent="1">
+                    <mxGeometry x="747" y="41.5" width="103" height="58" as="geometry"/>
+                </mxCell>
+                <mxCell id="25" value="上传成功" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=17;fontColor=#030303;" vertex="1" parent="1">
+                    <mxGeometry x="616" y="32.5" width="86" height="32" as="geometry"/>
+                </mxCell>
+                <mxCell id="26" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=17;fontColor=#030303;strokeColor=#030303;strokeWidth=2;" edge="1" parent="1" source="27" target="30">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="27" value="&lt;font style=&quot;font-size: 17px;&quot; color=&quot;#030303&quot;&gt;检测人员&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#030303;strokeWidth=2;" vertex="1" parent="1">
+                    <mxGeometry x="106" y="529.5" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="29" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#030303;strokeWidth=2;fontSize=17;fontColor=#030303;startArrow=none;startFill=0;endArrow=classic;endFill=1;" edge="1" parent="1" source="30" target="35">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="30" value="是否通过考核" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#030303;strokeWidth=2;fontSize=17;fontColor=#030303;fillColor=#FFFFFF;" vertex="1" parent="1">
+                    <mxGeometry x="424" y="502" width="115" height="115" as="geometry"/>
+                </mxCell>
+                <mxCell id="31" value="卷面成绩和实验成绩" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=17;fontColor=#030303;" vertex="1" parent="1">
+                    <mxGeometry x="231" y="524.5" width="171" height="32" as="geometry"/>
+                </mxCell>
+                <mxCell id="35" value="完成考核证书" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#030303;strokeWidth=2;fontSize=17;fontColor=#030303;fillColor=#FFFFFF;" vertex="1" parent="1">
+                    <mxGeometry x="701" y="529.5" width="129" height="58" as="geometry"/>
+                </mxCell>
+                <mxCell id="36" value="是" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=17;fontColor=#030303;" vertex="1" parent="1">
+                    <mxGeometry x="596" y="520.5" width="35" height="32" as="geometry"/>
+                </mxCell>
+                <mxCell id="37" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#030303;strokeWidth=2;fontSize=17;fontColor=#030303;startArrow=none;startFill=0;endArrow=classic;endFill=1;" edge="1" parent="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="608" y="561" as="sourcePoint"/>
+                        <mxPoint x="704" y="644" as="targetPoint"/>
+                        <Array as="points">
+                            <mxPoint x="608" y="644"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="38" value="否" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=17;fontColor=#030303;" vertex="1" parent="1">
+                    <mxGeometry x="618" y="641" width="35" height="32" as="geometry"/>
+                </mxCell>
+                <mxCell id="39" value="未通过考核" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#030303;strokeWidth=2;fontSize=17;fontColor=#030303;fillColor=#FFFFFF;" vertex="1" parent="1">
+                    <mxGeometry x="703" y="620" width="129" height="58" as="geometry"/>
+                </mxCell>
+                <mxCell id="40" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=17;fontColor=#030303;strokeColor=#030303;strokeWidth=2;" edge="1" parent="1" source="41">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1178.0000000000018" y="639.5" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="41" value="&lt;font style=&quot;font-size: 17px;&quot; color=&quot;#030303&quot;&gt;检测人员&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#030303;strokeWidth=2;" vertex="1" parent="1">
+                    <mxGeometry x="860" y="609.5" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="44" value="下载考核内容" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=17;fontColor=#030303;" vertex="1" parent="1">
+                    <mxGeometry x="1011" y="604.5" width="120" height="32" as="geometry"/>
+                </mxCell>
+                <mxCell id="45" value="试卷内容和视频内容" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#030303;strokeWidth=2;fontSize=17;fontColor=#030303;fillColor=#FFFFFF;" vertex="1" parent="1">
+                    <mxGeometry x="1178" y="609.5" width="173" height="58" as="geometry"/>
+                </mxCell>
+                <mxCell id="51" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=17;fontColor=#030303;strokeColor=#030303;strokeWidth=2;" edge="1" parent="1" source="52">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1198.0000000000018" y="394" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="52" value="&lt;font style=&quot;font-size: 17px;&quot; color=&quot;#030303&quot;&gt;检测人员&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#030303;strokeWidth=2;" vertex="1" parent="1">
+                    <mxGeometry x="880" y="364" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="53" value="申请对比测试" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=17;fontColor=#030303;" vertex="1" parent="1">
+                    <mxGeometry x="1032" y="359" width="120" height="32" as="geometry"/>
+                </mxCell>
+                <mxCell id="56" value="申请成功" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#030303;strokeWidth=2;fontSize=17;fontColor=#030303;fillColor=#FFFFFF;" vertex="1" parent="1">
+                    <mxGeometry x="1201" y="366" width="173" height="58" as="geometry"/>
+                </mxCell>
+                <mxCell id="62" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;fontSize=17;fontColor=#030303;strokeColor=#030303;strokeWidth=2;" edge="1" parent="1" source="63" target="65">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="63" value="&lt;font style=&quot;font-size: 17px;&quot; color=&quot;#030303&quot;&gt;检测人员&lt;/font&gt;" style="rounded=0;whiteSpace=wrap;html=1;fillColor=#FFFFFF;strokeColor=#030303;strokeWidth=2;" vertex="1" parent="1">
+                    <mxGeometry x="106" y="735.5" width="120" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="64" style="edgeStyle=none;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#030303;strokeWidth=2;fontSize=17;fontColor=#030303;startArrow=none;startFill=0;endArrow=classic;endFill=1;" edge="1" parent="1" source="65" target="67">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+                <mxCell id="65" value="查询" style="ellipse;whiteSpace=wrap;html=1;aspect=fixed;strokeColor=#030303;strokeWidth=2;fontSize=17;fontColor=#030303;fillColor=#FFFFFF;" vertex="1" parent="1">
+                    <mxGeometry x="424" y="708" width="115" height="115" as="geometry"/>
+                </mxCell>
+                <mxCell id="66" value="查询是否有对比测试" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=17;fontColor=#030303;" vertex="1" parent="1">
+                    <mxGeometry x="231" y="730.5" width="171" height="32" as="geometry"/>
+                </mxCell>
+                <mxCell id="67" value="显示对比测试" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#030303;strokeWidth=2;fontSize=17;fontColor=#030303;fillColor=#FFFFFF;" vertex="1" parent="1">
+                    <mxGeometry x="701" y="735.5" width="129" height="58" as="geometry"/>
+                </mxCell>
+                <mxCell id="68" value="是" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=17;fontColor=#030303;" vertex="1" parent="1">
+                    <mxGeometry x="596" y="726.5" width="35" height="32" as="geometry"/>
+                </mxCell>
+                <mxCell id="69" style="edgeStyle=none;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;strokeColor=#030303;strokeWidth=2;fontSize=17;fontColor=#030303;startArrow=none;startFill=0;endArrow=classic;endFill=1;" edge="1" parent="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="608" y="766.9999999999998" as="sourcePoint"/>
+                        <mxPoint x="704" y="850" as="targetPoint"/>
+                        <Array as="points">
+                            <mxPoint x="608" y="850"/>
+                        </Array>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="70" value="否" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;fontSize=17;fontColor=#030303;" vertex="1" parent="1">
+                    <mxGeometry x="618" y="847" width="35" height="32" as="geometry"/>
+                </mxCell>
+                <mxCell id="71" value="提示无对比测试" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#030303;strokeWidth=2;fontSize=17;fontColor=#030303;fillColor=#FFFFFF;" vertex="1" parent="1">
+                    <mxGeometry x="703" y="826" width="129" height="58" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

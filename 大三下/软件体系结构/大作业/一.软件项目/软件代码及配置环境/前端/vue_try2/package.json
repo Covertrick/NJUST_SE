@@ -1,0 +1,34 @@
+{
+  "name": "vue_try2",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@element-plus/icons-vue": "^2.3.1",
+    "@pdf-lib/fontkit": "^1.1.1",
+    "axios": "^1.7.7",
+    "blob-stream": "^0.1.3",
+    "element-plus": "^2.8.7",
+    "fontkit": "^2.0.4",
+    "html2canvas": "^1.4.1",
+    "html2pdf.js": "^0.10.2",
+    "jspdf": "^2.5.2",
+    "pdf-lib": "^1.17.1",
+    "pdfkit": "^0.15.1",
+    "vue": "^3.5.13",
+    "vue_try2": "file:",
+    "vue-router": "^4.4.5",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.1.4",
+    "unplugin-auto-import": "^0.18.3",
+    "unplugin-vue-components": "^0.27.4",
+    "vite": "^5.4.10"
+  }
+}

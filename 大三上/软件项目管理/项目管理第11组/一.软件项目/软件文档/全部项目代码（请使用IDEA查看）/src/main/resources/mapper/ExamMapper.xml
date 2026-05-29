@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.njust.csp.mapper.ExamMapper">
+
+    <insert id="addNewExamResult" parameterType="com.njust.csp.POJO.ExamResults">
+        insert into csp_exam_results('number','total_certification_score','examination_date','this_rank','compare_rank','this_certification_score')
+        values (#{number},#{totalCertificationScore},#{examinationDate},#{thisRank},#{compareRank},#{thisCertificationScore})
+    </insert>
+    <update id="updateExamResult">
+        update csp_exam_results
+        <set>
+            <if test="totalCertificationScore!=null">
+                total_certification_score=#{totalCertificationScore},
+            </if>
+            <if test="examinationDate!=null and examinationDate!=''">
+                examination_date=#{examinationDate},
+            </if>
+            <if test="totalCertificationScore!=null">
+                this_rank=#{thisRank},
+            </if>
+            <if test="totalCertificationScore!=null">
+                compare_rank=#{compareRank},
+            </if>
+            <if test="totalCertificationScore!=null">
+                this_certification_score=#{thisCertificationScore}
+            </if>
+        </set>
+        where number = #{number} and examination_date = #{examinationDate}
+    </update>
+    <select id="getExamResultByNumber" resultType="com.njust.csp.POJO.ExamResults">
+        select * from csp_exam_results
+        where number = #{number};
+    </select>
+    <select id="getExamResultOnlyByDate" resultType="com.njust.csp.POJO.ExamResults">
+        select * from csp_exam_results
+        where examination_date = #{examination_date};
+    </select>
+    <select id="getExamResultByDate" resultType="com.njust.csp.POJO.ExamResults">
+        select * from csp_exam_results
+        where number = #{number} and examination_date = #{examination_date};
+    </select>
+    <select id="getExamResultOrderByString" resultType="com.njust.csp.POJO.ExamResults">
+        select * from csp_exam_results
+        order by ${str};
+    </select>
+    <select id="getExamResultByDateOrderByString" resultType="com.njust.csp.POJO.ExamResults">
+        select * from csp_exam_results
+        where examination_date = #{examination_date} order by ${str};
+    </select>
+    <delete id="deleteByNumberDate" parameterType="java.lang.String">
+        delete
+        from csp_exam_results
+        where number = #{number} and examination_date = #{examination_date};
+    </delete>
+</mapper>

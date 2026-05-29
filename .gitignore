@@ -1,0 +1,36 @@
+# 编译缓存
+target/
+.cache/
+node_modules/
+__pycache__/
+build/
+dist/
+*.exe
+*.pdb
+*.o
+*.class
+
+# 大文件
+*.mp4
+*.avi
+*.zip
+*.rar
+*.7z
+*.iso
+
+# 临时文件
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+
+# Visual Studio
+.vs/
+*.ipch
+*.pch
+*.suo
+*.user
+Debug/
+Release/
+x64/
+x86/

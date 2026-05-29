@@ -1,0 +1,11 @@
+spring:
+  datasource:
+    url: jdbc:sqlite:test.sqlite
+    driver-class-name: org.sqlite.JDBC
+  #    username: root
+  #    password: root
+mybatis:
+  mapper-locations: classpath:mapper/*.xml
+  type-aliases-package: com.njust.csp.entity
+  configuration:
+    map-underscore-to-camel-case: true

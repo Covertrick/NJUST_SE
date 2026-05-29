@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="com.njust.csp.mapper.StudentMapper">
+    <insert id="addStudent" parameterType="com.njust.csp.POJO.StudentInformation">
+        insert into student_information('name','number','freeChance','priority','time_of_admission')
+        values (#{name},#{number},#{freeChance},#{priority},#{timeOfAdmission})
+    </insert>
+    <update id="setPriority">
+        update student_information set priority = #{priority}
+        where number = #{number}
+    </update>
+    <update id="updateStudentInfo">
+        update student_information
+        <set>
+            <if test="name!=null and name!=''">
+                name = #{name},
+            </if>
+            <if test="freeChance!=null">
+                freeChance = #{freeChance},
+            </if>
+            <if test="priority!=null">
+                priority = #{priority},
+            </if>
+            <if test="timeOfAdmission!=null and timeOfAdmission!=''">
+                time_of_admission = #{timeOfAdmission},
+            </if>
+        </set>
+        where number = #{number}
+    </update>
+    <select id="getStudentByNumber" resultType="com.njust.csp.POJO.StudentInformation">
+        select * from student_information
+        where number = #{number};
+    </select>
+    <select id="getStudentByName" resultType="com.njust.csp.POJO.StudentInformation">
+        select * from student_information
+        where name = #{name};
+    </select>
+    <select id="getStudentOrderByString" resultType="com.njust.csp.POJO.StudentInformation">
+        select * from student_information
+        order by ${str};
+    </select>
+    <select id="getStudentByFreeChance" resultType="com.njust.csp.POJO.StudentInformation">
+        select * from student_information
+        where freeChance = #{freeChance};
+    </select>
+    <delete id="deleteByNumber" parameterType="java.lang.String">
+        delete from student_information
+        where number = #{number};
+    </delete>
+</mapper>

@@ -1,0 +1,16 @@
+├── （e）使用实例
+│   ├── LexicalAnalysis.txt                                    # 词法分析文法
+│   ├── LexicalAnalysisProcess.txt                        # 词法分析结果
+│   ├── LexicalAnalysisSourceProgram.txt            # 词法分析源程序
+│   ├── LexicalAnalysisSourceProgram2.txt          # 词法分析源程序（完全正确）
+│   ├── LexicalAnalysisSourceProgram3.txt          # 词法分析源程序（词法错误）
+│   ├── LexicalAnalysisSourceProgram4.txt          # 词法分析源程序（语法错误）
+│   ├── SyntaxAnalysisGrammar.txt                     # 语法分析文法
+│   ├── SyntaxAnalysisProcess.txt                        # 语法分析结果
+│   └── SyntaxAnalysisSourceProgram.txt            # 语法分析输入符号串（转换后）
+
+其中直接将第一题想要使用的测试用例：词法分析源程序粘贴进LexicalAnalysisSourceProgram.txt  中后编译
+
+将编译的结果，即生成的LexicalAnalysisProcess.txt 和SyntaxAnalysisSourceProgram.txt  粘贴到第二问语法分析文件对应的txt内
+
+即可看到对应词法分析后的语法分析

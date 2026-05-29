@@ -1,0 +1,43 @@
+-- `034_reservation`.details definition
+
+CREATE TABLE `details` (
+  `oId` int NOT NULL,
+  `pId` int NOT NULL,
+  `oCount` varchar(100) DEFAULT NULL,
+  PRIMARY KEY (`oId`,`pId`)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
+
+-- `034_reservation`.product definition
+
+CREATE TABLE `product` (
+  `pId` int NOT NULL AUTO_INCREMENT,
+  `pName` varchar(100) DEFAULT NULL,
+  `pPrice` varchar(100) DEFAULT NULL,
+  `pCount` varchar(100) DEFAULT NULL,
+  PRIMARY KEY (`pId`)
+) ENGINE=InnoDB AUTO_INCREMENT=1 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
+
+-- `034_reservation`.reservation definition
+
+CREATE TABLE `reservation` (
+  `oId` int NOT NULL AUTO_INCREMENT,
+  `uId` int DEFAULT NULL,
+  `oTime` timestamp NULL DEFAULT NULL,
+  `oTotal` varchar(100) DEFAULT NULL,
+  `oStatus` varchar(100) DEFAULT NULL,
+  PRIMARY KEY (`oId`)
+) ENGINE=InnoDB AUTO_INCREMENT=1 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+
+
+
+-- `034_reservation`.`user` definition
+
+CREATE TABLE `user` (
+  `uId` int NOT NULL AUTO_INCREMENT,
+  `uName` varchar(100) DEFAULT NULL,
+  `uPw` varchar(100) DEFAULT NULL,
+  PRIMARY KEY (`uId`)
+) ENGINE=InnoDB AUTO_INCREMENT=1 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci;
+

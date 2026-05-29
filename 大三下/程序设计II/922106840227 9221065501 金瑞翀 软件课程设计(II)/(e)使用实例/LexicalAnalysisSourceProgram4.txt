@@ -1,0 +1,14 @@
+# include < iostream >
+int main ( )
+{
+	int a123_ ;
+	int ab = 0x12ff ;
+	int _c = 1 ;
+	int _bcsd12 _bcsd12 = 2i ;
+	int _dsf_dfa12_ = 123 ;
+	aa = 0.123i ;
+	_bc += 2 ;
+	_bcsd12 = 10.23e+324 ;
+	return 0 ;
+}
+
